@@ -1,0 +1,6 @@
+{
+  "name": "NetAudit LAN & VLAN",
+  "description": "Ứng dụng quét thông tin cấu hình phần cứng máy tính trong mạng LAN và phân tích cấu hình phân đoạn VLAN 802.1Q.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
